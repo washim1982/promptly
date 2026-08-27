@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Vite / TS caches
+.vite/
+node_modules/.tmp/
+*.tsbuildinfo
+
+# Large model / test artifacts (never commit — gated & multi-GB)
+public/test-model.litertlm
+*.litertlm
+*.task
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Local agent/tooling
+.claude/

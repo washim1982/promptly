@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Imaginarium — Private, Browser-Based AI (Local Gemma on WebGPU)</title>
+    <meta
+      name="description"
+      content="Imaginarium is a free, privacy-first AI workspace that runs Google Gemma models entirely in your browser with WebGPU. Chat and analyze PDFs on-device — no server, no data leaves your machine."
+    />
+    <meta
+      name="keywords"
+      content="local AI, browser AI, Gemma, WebGPU, LiteRT-LM, private AI chat, on-device LLM, offline AI, PDF AI, client-side inference"
+    />
+    <meta name="author" content="Imaginarium" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0c0e12" />
+    <link rel="canonical" href="https://xenomorphy-ai.com/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Imaginarium" />
+    <meta
+      property="og:title"
+      content="Imaginarium — Private, Browser-Based AI (Local Gemma on WebGPU)"
+    />
+    <meta
+      property="og:description"
+      content="Run Google Gemma models entirely in your browser with WebGPU. Private, on-device AI chat and PDF tools — no server, no data leaves your machine."
+    />
+    <meta property="og:url" content="https://xenomorphy-ai.com/" />
+    <meta property="og:image" content="https://xenomorphy-ai.com/favicon.svg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Imaginarium — Private, Browser-Based AI"
+    />
+    <meta
+      name="twitter:description"
+      content="Run Google Gemma models entirely in your browser with WebGPU. Private, on-device AI — nothing leaves your machine."
+    />
+
+    <!-- Structured data for richer search results -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Imaginarium",
+        "url": "https://xenomorphy-ai.com/",
+        "applicationCategory": "Productivity",
+        "operatingSystem": "Web browser with WebGPU",
+        "browserRequirements": "Requires WebGPU (Chrome/Edge 121+)",
+        "description": "A private, browser-based AI workspace that runs Google Gemma models entirely on-device using LiteRT-LM and WebGPU.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
